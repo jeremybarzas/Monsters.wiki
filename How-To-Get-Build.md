@@ -35,6 +35,6 @@ Navigate to the link "Cardboard Wars WebGL" in the Links section below.
 
 [Releases Page](https://github.com/jeremybarzas/Monsters/releases)
 
-[Direct Download](https://github.com/jeremybarzas/Unity-Cardboard_Wars/releases/download/Final/HorrorHangover.zip)
+[Direct Download](https://github.com/jeremybarzas/Monsters/releases/download/1.0/HorrorHangover.zip)
 
 [itch.io Web Page](https://facehead.itch.io/horror-hangover)
