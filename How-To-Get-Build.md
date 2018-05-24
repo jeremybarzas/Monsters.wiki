@@ -1,0 +1,40 @@
+# Download Instructions
+
+## Release Page Link
+
+Navigate to the link named "Release Page" in the Links section below
+
+Click the download link named "CardboardWars.zip" to stat the download the compressed build file.
+
+Extract the downloaded folder to the desktop of your machine.
+
+Open the "CardboardWars" folder.
+
+Run the "CardboardWars.exe" file.
+
+Click the "Play!" button after selecting screen resolution options.
+
+## Direct Download Link
+
+Navigate to the link named "Direct Download" in the Links section below.
+
+Extract the downloaded folder to the desktop of your machine.
+
+Open the "CardboardWars" folder.
+
+Run the "CardboardWars.exe" file.
+
+Click the "Play!" button after selecting screen resolution options.
+
+## WebGL Build
+
+Navigate to the link "Cardboard Wars WebGL" in the Links section below.
+
+
+# Links
+
+[Releases Page](https://github.com/jeremybarzas/Unity-Cardboard_Wars/releases)
+
+[Direct Download](https://github.com/jeremybarzas/Unity-Cardboard_Wars/releases/download/Final/CardboardWars.zip)
+
+[Cardboard Wars WebGL](https://jeremybarzas.github.io/Unity-Cardboard_Wars/)
