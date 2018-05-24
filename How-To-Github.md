@@ -1,7 +1,7 @@
 
 **Backlog** - https://trello.com/b/3mWjTu0U/backlog
 
-**Sprint Board - **https://trello.com/b/EiUGcvfa/sprint-board
+**Sprint Board** - https://trello.com/b/EiUGcvfa/sprint-board
 
 ## To Do
 **Permission: Project Manager from Backlog, Developers from Sprint Board**
