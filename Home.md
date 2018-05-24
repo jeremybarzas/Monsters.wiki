@@ -1,1 +1,1 @@
-Welcome to the Monsters wiki!
+Welcome to the Horror Hangover wiki!
