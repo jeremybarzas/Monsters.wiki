@@ -8,7 +8,7 @@ Click the download link named "CardboardWars.zip" to stat the download the compr
 
 Extract the downloaded folder to the desktop of your machine.
 
-Open the "CardboardWars" folder.
+Open the "Monsters" folder.
 
 Run the "CardboardWars.exe" file.
 
